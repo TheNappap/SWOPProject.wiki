@@ -1,6 +1,6 @@
 Welcome to the SWOPProject wiki!
 
-In this project an bug report system was created: BUGTRAP!
+In this project a bug report system was created: BUGTRAP!
 BUGTRAP has projects, subsystems, bugreports, users and even notifications!
 
 Wow. Very impressed. Such system.
